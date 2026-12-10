@@ -1,6 +1,6 @@
 # Drug Classification: When 100% Accuracy Is the Finding
 
-![tests](https://github.com/nadeer4/Drug_classification/actions/workflows/tests.yml/badge.svg)
+![tests](https://github.com/nadeer4/drug_classification/actions/workflows/tests.yml/badge.svg)
 
 The task: predict which of five drugs suits a patient from age, sex, blood pressure, cholesterol and blood sodium-to-potassium ratio (Na_to_K), using 200 patients.
 
